@@ -1,0 +1,11 @@
+@media(width>1440px) {
+    body {
+        background: linear-gradient(90deg, #ffffff 0%, #ffffff 6%, #ffd6e0 60%, #ffd6e0 100%);
+    }
+
+    button:hover {
+        cursor: pointer;
+        background-color: darkgreen;
+        transition: 0.5s;
+    }
+}

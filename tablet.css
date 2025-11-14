@@ -1,0 +1,46 @@
+@media(width>768px) {
+    .cont {
+        width: 600px;
+        height: 456px;
+        display: grid;
+        grid-template-columns: 300px 300px;
+
+    }
+
+    header {
+        width: 300px;
+        height: 456px;
+        background-image: url(./assets/img1.svg);
+    }
+
+    main {
+        width: 300px;
+        height: 456px;
+    }
+
+    h1 {
+        width: 236px;
+        height: 96px;
+    }
+
+    h3 {
+        width: 236px;
+        height: 88px;
+        font-size: 14px;
+        line-height: 160%;
+    }
+
+    .txtbox {
+        padding-left: 25px;
+    }
+
+    button {
+        margin-top: 70px;
+        width: 236px;
+        height: 50px;
+    }
+
+    .last {
+        gap: 20px;
+    }
+}

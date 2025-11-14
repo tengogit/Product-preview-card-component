@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    user-select: none;
+    font-family: "Fraunces", "Montserrat", serif;
+    justify-content: center;
+    background: linear-gradient(90deg, #ffffff 0%, #ffffff 60%, #ffd6e0 60%, #ffd6e0 100%);
+}
+
+.cont {
+    width: 350px;
+    height: 750px;
+
+}
+
+header {
+    width: 350px;
+    height: 342px;
+    background-image: url(./assets/img.svg);
+    border-radius: 8px 8px 0px 0px;
+}
+
+main {
+    width: 350px;
+    height: 408px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+.txtbox {
+    width: 286px;
+    height: 272px;
+    margin-top: 32px;
+}
+
+h2 {
+    font-family: "Montserrat";
+    color: #6C7289;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 5px;
+    font-size: 12px;
+
+
+}
+
+h1 {
+    font-family: "Fraunces";
+    font-size: 32px;
+    font-weight: 800;
+    width: 286px;
+    height: 64px;
+    margin-top: 24px;
+    line-height: 100%;
+    color: #1C232B;
+}
+
+h3 {
+    width: 286px;
+    height: 88px;
+    line-height: 160%;
+    font-size: 14px;
+    color: #6C7289;
+    font-weight: 500;
+    margin-top: 24px;
+}
+
+.price {
+    width: 191px;
+    height: 32px;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.im1 {
+    width: 127px;
+    height: 32px;
+}
+
+.im2 {
+    width: 48px;
+    height: 16px;
+}
+
+button {
+    width: 286px;
+    height: 50px;
+    margin-top: 24px;
+    border: none;
+    background-color: #3D8168;
+    border-radius: 8px;
+    pointer-events: visible;
+}
+
+.last {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+
+h5 {
+    font-size: 14px;
+    font-weight: 800;
+    color: white;
+    font-family: "Montserrat";
+
+}
