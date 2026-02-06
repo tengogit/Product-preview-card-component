@@ -1,4 +1,4 @@
-@media(width>1440px) {
+@media(min-width:440px) {
     body {
         background: linear-gradient(90deg, #ffffff 0%, #ffffff 6%, #ffd6e0 60%, #ffd6e0 100%);
     }
